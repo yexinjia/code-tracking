@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "projects": {
+    "code-server-tabs": {
+      "totalLinesAdded": 54,
+      "totalLinesRemoved": 0,
+      "totalActiveTime": 0,
+      "files": {
+        "/Users/nietao/browser-plugins/code-server-tabs/manifest.json": [
+          {
+            "timestamp": "2026-12-05T13:29:42.406Z",
+            "fileName": "/Users/nietao/browser-plugins/code-server-tabs/manifest.json",
+            "fileType": ".json",
+            "linesAdded": 54,
+            "linesRemoved": 0,
+            "projectName": "code-server-tabs",
+            "content": {
+              "added": [],
+              "removed": []
+            },
+            "duration": 0,
+            "language": "json"
+          }
+        ]
+      },
+      "languageStats": {
+        "json": 0
+      },
+      "changeFrequency": {
+        "21": 0
+      },
+      "topFiles": [
+        "/Users/nietao/browser-plugins/code-server-tabs/manifest.json"
+      ],
+      "averageChangeSize": 54
+    }
+  },
+  "totalActiveTime": 0,
+  "totalProjects": 1,
+  "totalFiles": 1,
+  "mostActiveHours": [
+    21
+  ],
+  "mostUsedLanguages": [
+    "json"
+  ]
+}
